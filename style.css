@@ -1,0 +1,459 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background-attachment: fixed;
+    flex-wrap: wrap;
+}
+
+.logo {
+    width: 120px;
+    height: 40px;
+}
+
+.logoarea {
+    display: flex;
+    gap: 20px;
+}
+
+.links {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.home, .shop, .about, .contact {
+    color: black;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.heroarea {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: url(images/denimbg.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 650px;
+}
+
+.middleside h2 {
+    font-weight: 600;
+    font-size: 80px;
+    color: #fff;
+    text-align: left;
+    margin-top: 230px;
+    margin-bottom: 25px;
+    padding-left: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.middleside p {
+    font-weight: 600;
+    font-size: 35px;
+    color: white;
+    text-align: left;
+    padding-left: 20px;
+    font-family: Georgia, serif;
+}
+
+.searchbox {
+    border-radius: 2px;
+    padding: 5px;
+    border-bottom: 2px solid;
+    font-size: 16px;
+}
+
+input {
+    border: none;
+}
+
+.icons {
+    display: flex;
+    gap: 30px;
+    color: black;
+}
+
+.buttons {
+    padding-left: 20px;
+    padding-top: 35px;
+    display: flex;
+    gap: 50px;
+}
+
+.seefull, .shopnow {
+    font-size: 20px;
+    padding: 15px;
+    background: white;
+    text-decoration: none;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    border: none;
+}
+
+.katseyemain {
+    display: flex;
+    gap: 60px;
+    padding: 5px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.katseye {
+    width: 400px;
+    height: 600px;
+    text-align: center;
+}
+
+.katseye h3 {
+    padding-bottom: 10px;
+    font-size: 24px;
+}
+
+.katseye p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.katseye img {
+    width: 400px;
+    height: 600px;
+    display: block;
+    margin-top: 65px;
+    padding-bottom: 70px;
+}
+
+.featured {
+    padding-top: 30px;
+    padding-left: 20px;
+    background: #fff;
+}
+
+h1 {
+    font-size: 45px;
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+section {
+    position: relative;
+    z-index: 1;
+}
+
+.hover-image {
+    position: relative;
+    width: 400px;
+    height: 600px;
+}
+
+.hover-image img {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+.hover-image .hover {
+    opacity: 0;
+}
+
+.hover-image:hover .hover {
+    opacity: 1;
+}
+
+.hover-image:hover .default {
+    opacity: 0;
+}
+
+.side {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.side img {
+    width: 800px;
+    height: 720px;
+    max-width: 100%;
+}
+
+.rightside {
+    background: rgb(250, 246, 235);
+    flex: 1;
+}
+
+.rightside h2 {
+    font-weight: 600;
+    font-size: 80px;
+    color: black;
+    margin-top: 230px;
+    margin-bottom: 25px;
+    padding-left: 100px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.rightside p {
+    font-weight: 600;
+    font-size: 30px;
+    color: black;
+    padding-left: 100px;
+    font-family: Georgia, serif;
+}
+
+.button {
+    padding-left: 100px;
+    padding-top: 50px;
+}
+
+.explore {
+    font-size: 20px;
+    padding: 15px;
+    background: black;
+    text-decoration: none;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    border: none;
+}
+
+.category {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 70px;
+    max-width: 1100px;
+    flex-wrap: wrap;
+}
+
+.clothes {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: 570px;
+    margin-bottom: 50px;
+}
+
+.clothes img {
+    width: 100%;
+    height: 350px;
+    border-radius: 3px;
+}
+
+.clothes h3 {
+    margin-top: 15px;
+    font-size: 35px;
+    color: black;
+    padding-bottom: 10px;
+}
+
+.clothes p {
+    font-size: 18px;
+    color: black;
+    padding-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+.read-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #322a22;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: background 0.3s ease;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.categorytitle {
+    font-size: 5em;
+    text-align: center;
+    color: black;
+    font-weight: 800;
+    margin-top: 170px;
+    margin-bottom: 30px;
+}
+
+.categories {
+    background: rgb(243, 237, 229);
+}
+
+.fa-brands, .fa-youtube {
+    color: black;
+}
+
+footer {
+    padding: 100px;
+    margin-top: 50px;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    background: rgba(248, 245, 240, 0.351);
+    flex-wrap: wrap;
+}
+
+footer p {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+}
+
+.privacy {
+    color: black;
+    font-size: 14px;
+}
+
+footer h3 {
+    font-size: 25px;
+}
+
+.ending h3 {
+    font-size: 16px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    padding-bottom: 50px;
+}
+
+.ending {
+    background: rgba(233, 224, 212, 0.1);
+}
+
+/* 🔹 Responsive Media Queries */
+@media (max-width: 992px) {
+    .links {
+        gap: 30px;
+    }
+
+    .middleside h2 {
+        font-size: 50px;
+    }
+
+    .rightside h2 {
+        font-size: 50px;
+        padding-left: 20px;
+        margin-top: 100px;
+    }
+
+    .rightside p {
+        font-size: 20px;
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .heroarea {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .middleside h2 {
+        font-size: 40px;
+        margin-top: 100px;
+        text-align: center;
+    }
+
+    .middleside p {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .side {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rightside h2 {
+        font-size: 40px;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .rightside p {
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .button {
+        padding-left: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        width: 100px;
+        height: auto;
+    }
+
+    .middleside h2 {
+        font-size: 28px;
+    }
+
+    .middleside p {
+        font-size: 18px;
+    }
+
+    .katseye {
+        width: 100%;
+        height: auto;
+    }
+
+    .katseye img {
+        width: 100%;
+        height: auto;
+    }
+
+    .categorytitle {
+        font-size: 2em;
+        margin-top: 80px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ending h3 {
+        font-size: 12px;
+    }
+}

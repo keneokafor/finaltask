@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A U R E N - Checkout</title>
+  <script src="https://kit.fontawesome.com/3607f32f26.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <header>
+     <div class="logoarea">
+            <img src="images/logo.png" alt="logo" class="logo">
+            </div>
+        <nav class="links">
+            <a href="index.html" class="home">Home</a>
+            <a href="product.html" class="shop">Shop</a>
+            <a href="#" class="about">About</a>
+            <a href="#" class="contact">Contact</a>                  
+        </nav>
+        <div class="searchbox">
+            <input type="text" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+    <div class="icons">
+        <a href="index.html"><i class="fa-regular fa-house"></i></a>
+        <i class="fa-regular fa-star"></i>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+
+    </div>
+  </header>
+
+  
+  <main class="checkout-page">
+    <h1>Checkout</h1>
+    <form id="checkoutForm">
+      <h2>Billing Information</h2>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+
+      <h2>Shipping Information</h2>
+      <input type="text" placeholder="Shipping Address">
+
+      <h2>Payment Information</h2>
+      <input type="text" placeholder="Card Number" required>
+      <input type="text" placeholder="Expiry Date" required>
+      <input type="text" placeholder="CVV" required>
+
+      <h2>Order Summary</h2>
+      <div id="orderSummary"></div>
+
+      <div class="buttons2">
+      <button type="submit">Place Order</button>
+      <a href="cart.html" class="button">Back to Cart</a>
+      </div>
+    </form>
+  </main>
+
+  <script>
+    function loadOrderSummary() {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let summaryDiv = document.getElementById("orderSummary");
+      let total = 0;
+
+      summaryDiv.innerHTML = "";
+      cart.forEach(item => {
+        total += item.price * item.qty;
+        summaryDiv.innerHTML += `<p>${item.title} x${item.qty} — $${(item.price * item.qty).toFixed(2)}</p>`;
+      });
+
+      summaryDiv.innerHTML += `<strong>Total: $${total.toFixed(2)}</strong>`;
+    }
+
+    document.getElementById("checkoutForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Order placed successfully!");
+      localStorage.removeItem("cart");
+      window.location.href = "index.html";
+    });
+
+    loadOrderSummary();
+  </script>
+</body>
+</html>

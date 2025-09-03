@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A U R E N - Products</title>
+  <script src="https://kit.fontawesome.com/3607f32f26.js" crossorigin="anonymous"></script>
+ <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <style>
+    
+             
+  </style>
+</head>
+<body>
+  <header>
+     <div class="logoarea">
+            <img src="images/logo.png" alt="logo" class="logo">
+            </div>
+        <nav class="links">
+            <a href="index.html" class="home">Home</a>
+            <a href="product.html" class="shop">Shop</a>
+            <a href="#" class="about">About</a>
+            <a href="#" class="contact">Contact</a>            
+        </nav>
+        <div class="searchbox">
+            <input type="text" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+    <div class="icons">
+        <a href="index.html"><i class="fa-regular fa-house"></i></a>
+        <i class="fa-regular fa-star"></i>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+
+    </div>
+  </header>
+
+  <div class="products">
+    <main class="product-page">
+        <div class="gallery">
+      <img src="images/dani1.png" id="mainImage3" alt="Product" class="main-img">
+      <div class="thumbnails">
+        <img src="images/dani2.png" onclick="changeImage(this)">
+       </div>
+    </div>
+
+    <div class="details">
+      <h2>The DANIELA Supreme</h2>
+      <p class="price">$145.99</p>
+      <p class="desc">A pair of delicate and hand woven jeans, comes with a white bodysuit.</p>
+      <button onclick="addToCart4()">Add to Cart</button>
+    </div>
+  </main>
+
+  <main class="product-page">
+  
+    <div class="gallery">
+      <img src="images/manon1.png" id="mainImage2" alt="Product" class="main-img">
+      <div class="thumbnails">
+        <img src="images/manon2.png" onclick="changeImage(this)">
+       </div>
+    </div>
+
+    <div class="details">
+      <h2>The MANON Supreme</h2>
+      <p class="price">$138.99</p>
+      <p class="desc">A timeless denim two piece crafted with premium materials, designed for comfort and style.</p>
+      <button onclick="addToCart2()">Add to Cart</button>
+    </div>
+    
+  </main>
+  <main class="product-page">
+        <div class="gallery">
+      <img src="images/yoonchae1.png" id="mainImage4" alt="Product" class="main-img">
+      <div class="thumbnails">
+        <img src="images/yoonchae2.png" onclick="changeImage(this)">
+       </div>
+    </div>
+
+    <div class="details">
+      <h2>The YOONCHAE Supreme</h2>
+      <p class="price">$157.99</p>
+      <p class="desc">A timeless denim two piece set designed for comfort and style.</p>
+      <button onclick="addToCart3()">Add to Cart</button>
+    </div>
+  </main>
+
+  <main class="product-page">
+        <div class="gallery">
+      <img src="images/lara1.png" id="mainImage5" alt="Product" class="main-img">
+      <div class="thumbnails">
+        <img src="images/lara2.png" onclick="changeImage(this)">
+       </div>
+    </div>
+
+    <div class="details">
+      <h2>The LARA Supreme</h2>
+      <p class="price">$127.99</p>
+      <p class="desc">A timeless denim two piece crafted with premium materials, designed for comfort and style.</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  </main>
+
+  
+
+  <main class="product-page">
+        <div class="gallery">
+      <img src="images/sophia1.png" id="mainImage6" alt="Product" class="main-img">
+      <div class="thumbnails">
+        <img src="images/sophia2.png" onclick="changeImage(this)">
+       </div>
+    </div>
+
+    <div class="details">
+      <h2>The SOPHIA Supreme</h2>
+      <p class="price">$149.99</p>
+      <p class="desc">A pair of delicate skirt and denim jacket, suited for your comfort and style.</p>
+      <button onclick="addToCart5()">Add to Cart</button>
+    </div>
+  </main>
+  
+  </div>
+
+   <div class="proceed">
+      <a href="cart.html" class="checkout-btn2">Proceed to Cart</a>
+  </div>
+  <script>
+    function changeImage(el) {
+      document.getElementById("mainImage").src = el.src;
+    }
+
+    function addToCart() {
+      const product = {
+        id: 1,
+        title: "The LARA Supreme",
+        price: 127.99,
+        image: "images/lara1.png",
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      const existing = cart.find(item => item.id === product.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(product);
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert("Added to cart!");
+    }
+
+    function changeImage(el) {
+      document.getElementById("mainImage5").src = el.src;
+    }
+
+    function addToCart2() {
+      const product = {
+        id: 2,
+        title: "The MANON Supreme",
+        price: 138.99,
+        image: "images/manon1.png",
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      const existing = cart.find(item => item.id === product.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(product);
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert("Added to cart!");
+    }
+    function changeImage(el) {
+      document.getElementById("mainImage").src = el.src;
+    }
+
+     function addToCart4() {
+      const product = {
+        id: 1,
+        title: "The DANIELA Supreme",
+        price: 145.99,
+        image: "images/dani1.png",
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      const existing = cart.find(item => item.id === product.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(product);
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert("Added to cart!");
+    }
+
+    
+
+     function addToCart3() {
+      const product = {
+        id: 1,
+        title: "The YOONCHAE Supreme",
+        price: 157.99,
+        image: "images/yoonchae1.png",
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      const existing = cart.find(item => item.id === product.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(product);
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert("Added to cart!");
+    }
+
+    function changeImage(el) {
+      document.getElementById("mainImage").src = el.src;
+    }
+
+     function addToCart5() {
+      const product = {
+        id: 1,
+        title: "The SOPHIA Supreme",
+        price: 149.99,
+        image: "images/sophia1.png",
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      const existing = cart.find(item => item.id === product.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(product);
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert("Added to cart!");
+    }
+
+    function changeImage(el) {
+      document.getElementById("mainImage").src = el.src;
+    }
+    
+  </script>
+
+  
+</body>
+</html>
